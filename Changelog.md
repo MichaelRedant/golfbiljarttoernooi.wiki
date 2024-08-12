@@ -1,5 +1,17 @@
 # Changelog
 
+## 120824
+
+Changelog 12/08/24:
+* Live-scores aangepast om te zien per reeks
+* Logo's sponsors kleiner gemaakt
+* Goedkeuren wedstrijden stijl aangepast om duidelijker te zijn
+* Goedkeuren wedstrijden op dashboard aangepast voor admin en rol "team"
+* Gebruikers aanmaken aangepast om beter te werken met database en correct weg te schrijven
+* Gebruiker aanmaken email ingeven aangepast dat dezelfde email mag gebruikt worden bij andere gebruikers
+* Gebruikers bekijken aangepast om alle gebruikers te bekijken met rol "Team"
+* Gebruiker aanpassen aangepast om de gebruiker zijn wachtwoord aan te kunnen passen als admin
+
 ## 080824
 
 Changelog 08/08/24:
