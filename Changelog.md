@@ -8,6 +8,7 @@ Changelog 13/08/24:
 * Bye in wedstrijd bekijken in admin dashboard verbeterd in layout
 * Team dashboard aangepast zodat deze geen punt meer geeft voor toekomstige wedstrijden
 * Punten aangepast voor teams en spelers
+* Responsive layout sponsors
 
 ## 120824
 
