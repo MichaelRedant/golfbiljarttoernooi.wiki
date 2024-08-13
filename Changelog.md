@@ -1,5 +1,14 @@
 # Changelog
 
+##130824
+
+Changelog 13/08/24:
+* Goed te keuren wedstrijd pas op de dag zelf in team dashboard & admindashboard
+* Wedstrijd bekijken in admin dashboard betere layout in geval van wedstrijd op de dag zelf 
+* Bye in wedstrijd bekijken in admin dashboard verbeterd in layout
+* Team dashboard aangepast zodat deze geen punt meer geeft voor toekomstige wedstrijden
+* Punten aangepast voor teams en spelers
+
 ## 120824
 
 Changelog 12/08/24:
