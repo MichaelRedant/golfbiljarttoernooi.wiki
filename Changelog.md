@@ -1,6 +1,6 @@
 # Changelog
 
-##130824
+## 130824
 
 Changelog 13/08/24:
 * Goed te keuren wedstrijd pas op de dag zelf in team dashboard & admindashboard
