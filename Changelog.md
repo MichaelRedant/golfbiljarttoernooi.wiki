@@ -1,5 +1,23 @@
 # Changelog
 
+## 170824
+Changelog 17/08/24:
+* In het geval dat er een wedstrijd plaatsvind zal (enkel) de thuisploeg een nieuwe sectie vinden in het dashboard met daarbij de button "wedstrijd spelen"
+* "Forfait" aangepast
+* Mogelijkheid tot niet selecteren van "kapitein" en "reservespeler"
+* Bij het selecteren van spelers niet meer mogelijk om 2x dezelfde speler te kiezen
+* In het geval van het moeten goedkeuren van een wedstrijd zal dit enkel op de dag en wanneer de wedstrijd is gespeeld "wedstrijd goedkeuren" op het dashboard van het uit-team komen te staan
+* Bij het ingeven van 1M, 2M of Belle kunnen pijltjes of cijfers gebruikt worden om in te vullen
+* Bij Live scores zijn nu alle gegevens terug te vinden die in het match formulier in te vullen zijn, in real time aanpassingen bij scores etc.. 
+* Bij Live scores zijn alle wedstrijden inklapbaar om een overzicht te houden
+* Bij het invullen van een wedstrijdformulier is het mogelijk om weg te gaan en terug te komen zonder verlies van gegevens en dit voor 5 uur
+* Bij het moeten goedkeuren van de wedstrijd voor het uit-team is nu alle informatie te zien van het wedstrijdformulier om goed te keuren
+* Bij het verwijderen van een wedstrijd (enkel als admin) worden alle gegevens van die wedstrijd verwijderd, ook alle individuele matchen, voor correcte statistieken
+* Bij nadien aanpassen van de wedstrijd (enkel als admin) kan nu alle aspecten aangepast worden van desbetreffende wedstrijd. Zowel score als individuele matchen van speler, voor correcte statistieken
+* Sponsors verkleind en 1 per slide gemaakt, slides per 6 seconden. Bij het hoveren over de sponsor pauzeert de slide ook
+* "Download regelement" toegevoegd aan navigatie balk "informatie"
+* Wedstrijden bekijken voor (reeks x) als admin in dashboard aangepast met de mogelijkheid tot verkleinen van "aankomende wedstrijden" en "voorbije wedstrijden"
+
 ## 130824
 
 Changelog 13/08/24:
